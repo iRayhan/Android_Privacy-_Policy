@@ -54,4 +54,4 @@ If we change this policy, we will update the date at the top and publish the new
 
 ## Contact
 
-Questions about this policy: \[contact email address\].
+Questions about this policy: mdrchowdhury786@gmail.com.
