@@ -44,10 +44,6 @@ Your device’s backup features, such as Android backup or iCloud, may include a
 
 Card details are kept in the app’s private storage, and the app can be protected with biometrics or your device lock. We recommend setting a screen lock on your device and choosing a strong password for exports. Because nothing is stored on our side, we cannot restore lost data.
 
-## Children
-
-The app is not directed to children, and we do not knowingly collect information from anyone.
-
 ## Your rights
 
 All of your data is on your device and under your control. Because we do not collect or hold personal information, there is nothing for us to access, correct or delete on our side. You can view, edit and delete your cards in the app at any time.
